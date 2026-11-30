@@ -10,9 +10,6 @@ I thrive at the intersection of engineering efficiency, strategic business growt
 * **Global Mindset:** Experienced in multicultural environments, adapting quickly to international teams, workflows, and markets.
 * **Bilingual Capability:** Fully fluent in both English and Spanish, enabling seamless communication in global tech ecosystems.
 
-### 🎯 Next Major Milestone
-* 🇵🇹 **Web Summit Lisbon:** Actively preparing to connect with tech disruptors, venture capital, and forward-thinking startups in Lisbon. Let's talk scale, efficiency, and tech!
-
 ---
 
 ### 💡 Core Soft Skills & Leadership

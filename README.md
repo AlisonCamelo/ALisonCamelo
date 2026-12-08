@@ -1,32 +1,31 @@
-# Hi there, I'm Alison Camelo! 🚀
+# Hi, I'm Alison Camelo 👋
 
-I am an **Industrial Engineer**, **Tech Entrepreneur**, and **Global Thinker** based in Madrid. Currently, I am sharpening my technical edge through intensive software engineering at **42 Madrid**, merging process optimization with low-level systems programming.
+Industrial Engineer (Universidad Santo Tomás, Bogotá) turned software engineering student at **42 Madrid**. Based in Madrid, fluent in English and Spanish, with international experience in the Middle East and Latin America.
 
-I thrive at the intersection of engineering efficiency, strategic business growth, and robust code. 
-
----
-
-### 🌍 International Outlook & Experience
-* **Global Mindset:** Experienced in multicultural environments, adapting quickly to international teams, workflows, and markets.
-* **Bilingual Capability:** Fully fluent in both English and Spanish, enabling seamless communication in global tech ecosystems.
+I'm building a career in technology at the intersection of **software, cybersecurity and business**.
 
 ---
 
-### 💡 Core Soft Skills & Leadership
-* **Entrepreneurial Grit:** Founder and manager of a location-based business; I know what it takes to build, budget, and market from the ground up.
-* **Problem Solving & Adaptability:** Industrial engineering trained me to optimize systems; 42 Madrid is training me to tackle complex logic under pressure.
-* **Communication & Empathy:** Skilled in high-value client relations, active listening, and team collaboration.
+### 🔭 What I'm working on
+* **42 Madrid:** algorithms, data structures and low-level programming in **C**, now moving into **Python** (current project: a maze generator, *A-Maze-ing*).
+* **Cybersecurity and networking:** weekly practice with OverTheWire Bandit and network labs.
+* **Business Development at [ASD Solutions](https://asdsolutions.es):** custom software and automation for SMEs (ordering portals, bookings, CRM, AI assistants).
 
 ---
 
-### 🛠️ Tech Stack & Foundations
-* **Software Foundations (42 Madrid):** C, C++, Shell Scripting (Bash), Unix/Linux, Git & GitHub.
-* **Engineering & Operations:** Process Optimization, Data Analysis, Business Automation, Digital Workflows.
+### 🛠️ Tech and tools
+* **Languages:** C, Python, Shell (Bash)
+* **Systems:** Unix/Linux, Git & GitHub, Docker basics
+* **Also:** process optimization, data analysis, business automation, client and partner relations
 
 ---
 
-### 🔭 What I'm Focused On Right Now
-* Mastering algorithmic logic, data structures, and memory management at 42 Madrid.
-* Integrating automation and tech stacks to scale location-based services.
+### 💼 Background
+* Founded and ran **Home Bar Bogotá** (mobile bar service for events, Colombia): marketing, costs, sales and operations.
+* Hospitality and operations leadership in **Bahrain**.
+* Industrial Engineering (2017–2022): process thinking applied to code and business.
 
-👋 **Let's connect!** Whether you want to talk about process engineering, software logic, or meet up at the Web Summit, my inbox is open.
+---
+
+### 📬 Let's connect
+Open to conversations about cybersecurity, software, and tech entrepreneurship. Find me on LinkedIn: [alisoncamelo](https://www.linkedin.com/in/alisoncamelo/).

@@ -1,31 +1,39 @@
 # Hi, I'm Alison Camelo 👋
 
-Industrial Engineer (Universidad Santo Tomás, Bogotá) turned software engineering student at **42 Madrid**. Based in Madrid, fluent in English and Spanish, with international experience in the Middle East and Latin America.
+**From behind the bar to the code.** Industrial engineer turned software engineering student at **42 Madrid**, focused on **cybersecurity** and on building tech businesses.
 
-I'm building a career in technology at the intersection of **software, cybersecurity and business**.
-
----
-
-### 🔭 What I'm working on
-* **42 Madrid:** algorithms, data structures and low-level programming in **C**, now moving into **Python** (current project: a maze generator, *A-Maze-ing*).
-* **Cybersecurity and networking:** weekly practice with OverTheWire Bandit and network labs.
-* **Business Development at [ASD Solutions](https://asdsolutions.es):** custom software and automation for SMEs (ordering portals, bookings, CRM, AI assistants).
+I ran bars in Bahrain and my own mobile bar business in Bogotá. Now I write C and Python, break things on purpose in security labs, and help companies automate their orders, stock and invoicing.
 
 ---
 
-### 🛠️ Tech and tools
-* **Languages:** C, Python, Shell (Bash)
-* **Systems:** Unix/Linux, Git & GitHub, Docker basics
-* **Also:** process optimization, data analysis, business automation, client and partner relations
+### 🔭 Now
+- **42 Madrid** · C → Python. Current project: **A-Maze-ing**, a maze generator in Python (pair project).
+- **Cybersecurity** · OverTheWire Bandit every week with my study group **[NetRunners42](https://github.com/NetRunners42)**.
+- **Quantum computing** · co-lead of the 42 Madrid quantum computing league.
+- **Business Development at [ASD Solutions](https://asdsolutions.es)** · custom B2B software: ordering portals for distributors, automation, security audits.
+- **[@delbaralcodigo](https://github.com/AlisonCamelo/delbaralcodigo)** · short videos that explain programming and cybersecurity with bar analogies (in Spanish).
 
 ---
 
-### 💼 Background
-* Founded and ran **Home Bar Bogotá** (mobile bar service for events, Colombia): marketing, costs, sales and operations.
-* Hospitality and operations leadership in **Bahrain**.
-* Industrial Engineering (2017–2022): process thinking applied to code and business.
+### 🧩 Selected 42 projects
+| Project | What it shows |
+|---|---|
+| [Push_swap](https://github.com/AlisonCamelo/Push_swap) | Sorting with two stacks and the fewest moves: algorithms and optimisation in C |
+| [Get_next_line](https://github.com/AlisonCamelo/Get_next_line) | Reading files line by line: static memory and buffers |
+| [ft_printf](https://github.com/AlisonCamelo/ft_printf) | Rebuilding `printf`: variadic functions and formatting |
+| [Libft](https://github.com/AlisonCamelo/Libft) | My own C standard library, the base of every later project |
+| [Born2BeRoot](https://github.com/AlisonCamelo/Born2BeRoot) | Hardened Linux server: users, sudo, firewall, SSH |
+| [Exam Rank 02](https://github.com/AlisonCamelo/-42-Exam-Rank-02-The-Art-of-Pure-Logic-Resilience) | Pure logic under exam pressure |
 
 ---
 
-### 📬 Let's connect
-Open to conversations about cybersecurity, software, and tech entrepreneurship. Find me on LinkedIn: [alisoncamelo](https://www.linkedin.com/in/alisoncamelo/).
+### 🛠️ Tools
+**Languages:** C · Python · Bash  
+**Systems:** Linux · Git & GitHub · networking basics  
+**Business:** process optimisation (industrial engineering), sales, client and partner relations
+
+---
+
+### 📬 Let's talk
+Cybersecurity, software for SMEs, or tech entrepreneurship.  
+[LinkedIn](https://www.linkedin.com/in/alisoncamelo/) · [ASD Solutions](https://asdsolutions.es)

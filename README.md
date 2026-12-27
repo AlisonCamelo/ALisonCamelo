@@ -23,7 +23,9 @@ I ran bars in Bahrain and my own mobile bar business in Bogotá. Now I write C a
 | [ft_printf](https://github.com/AlisonCamelo/ft_printf) | Rebuilding `printf`: variadic functions and formatting |
 | [Libft](https://github.com/AlisonCamelo/Libft) | My own C standard library, the base of every later project |
 | [Born2BeRoot](https://github.com/AlisonCamelo/Born2BeRoot) | Hardened Linux server: users, sudo, firewall, SSH |
-| [Exam Rank 02](https://github.com/AlisonCamelo/-42-Exam-Rank-02-The-Art-of-Pure-Logic-Resilience) | Pure logic under exam pressure |
+| [Exam Rank 02](https://github.com/AlisonCamelo/42-exam-rank-02) | Pure logic under exam pressure |
+
+Early piscine exercises (C and Shell) are archived on my profile.
 
 ---
 

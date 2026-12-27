@@ -15,7 +15,12 @@ I ran bars in Bahrain and my own mobile bar business in Bogotá. Now I write C a
 
 ---
 
-### 🧩 Selected 42 projects
+### 💼 Real-world project
+**[Pretty Woman by Me](https://github.com/AlisonCamelo/prettywomanbyme-website)** · website, local SEO and a privacy-first booking assistant for my micropigmentation business in Madrid ([live site](https://prettywomanbyme.com)).
+
+---
+
+### 🧩 42 projects
 | Project | What it shows |
 |---|---|
 | [Push_swap](https://github.com/AlisonCamelo/Push_swap) | Sorting with two stacks and the fewest moves: algorithms and optimisation in C |
@@ -25,7 +30,8 @@ I ran bars in Bahrain and my own mobile bar business in Bogotá. Now I write C a
 | [Born2BeRoot](https://github.com/AlisonCamelo/Born2BeRoot) | Hardened Linux server: users, sudo, firewall, SSH |
 | [Exam Rank 02](https://github.com/AlisonCamelo/42-exam-rank-02) | Pure logic under exam pressure |
 
-Early piscine exercises (C and Shell) are archived on my profile.
+📚 **[42 learning process](https://github.com/AlisonCamelo/42-learning-process)** · my engineering journal: trials, diagrams and bugs behind each project.  
+🏊 **[42 Piscine](https://github.com/AlisonCamelo/42-piscine)** · where it started: Shell and C modules, organised.
 
 ---
 

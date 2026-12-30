@@ -7,7 +7,7 @@ I ran bars in Bahrain and my own mobile bar business in Bogotá. Now I write C a
 ---
 
 ### 🔭 Now
-- **42 Madrid** · C → Python. Just finished **[A-Maze-ing](https://github.com/AlisonCamelo/Ama.zing)** (100/100), a maze generator in Python built in a pair. Now on the Python modules.
+- **42 Madrid** · C → Python. Just finished **[A-Maze-ing](https://github.com/AlisonCamelo/Ama.zing)** (100/100), a maze generator in Python built in a pair. Now on the [Python modules](https://github.com/AlisonCamelo/Python).
 - **Cybersecurity** · OverTheWire Bandit every week with my study group **[NetRunners42](https://github.com/NetRunners42)**.
 - **Quantum computing** · co-lead of the 42 Madrid quantum computing league.
 - **Business Development at [ASD Solutions](https://asdsolutions.es)** · custom B2B software: ordering portals for distributors, automation, security audits.
@@ -24,6 +24,7 @@ I ran bars in Bahrain and my own mobile bar business in Bogotá. Now I write C a
 | Project | What it shows |
 |---|---|
 | [A-Maze-ing](https://github.com/AlisonCamelo/Ama.zing) | Maze generator in Python (pair project with Bruno Fernández): DFS to build it, BFS for the shortest path, packaged for `pip` |
+| [Python modules](https://github.com/AlisonCamelo/Python) | From first functions to packages, abstract classes and design patterns |
 | [Push_swap](https://github.com/AlisonCamelo/Push_swap) | Sorting with two stacks and the fewest moves: algorithms and optimisation in C |
 | [Get_next_line](https://github.com/AlisonCamelo/Get_next_line) | Reading files line by line: static memory and buffers |
 | [ft_printf](https://github.com/AlisonCamelo/ft_printf) | Rebuilding `printf`: variadic functions and formatting |
